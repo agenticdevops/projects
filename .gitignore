@@ -1,0 +1,4 @@
+agent.kubeconfig
+**/runs/
+**/capture/
+*.kubeconfig

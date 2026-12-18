@@ -1,0 +1,21 @@
+name: Project idea
+description: Suggest an agent for us to build in a future episode
+labels: [project-idea]
+body:
+  - type: input
+    id: domain
+    attributes: {label: Domain, description: "Kubernetes, CI/CD, IaC, cloud, Linux, on-call, MLOps..."}
+    validations: {required: true}
+  - type: textarea
+    id: job
+    attributes: {label: What should the agent do?, description: The job, in a few sentences}
+    validations: {required: true}
+  - type: input
+    id: trigger
+    attributes: {label: How is it triggered?, description: "on demand, Slack, an alert, a schedule, a PR..."}
+  - type: input
+    id: tools
+    attributes: {label: Tools and systems it touches}
+  - type: textarea
+    id: safety
+    attributes: {label: What must it never do?}
