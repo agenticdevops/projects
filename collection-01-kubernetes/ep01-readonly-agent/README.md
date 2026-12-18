@@ -144,6 +144,36 @@ no
 
 ## Part B: Lock 2, allow only the tools the job needs
 
+This folder is the agent. **List** it to see every file that makes it one:
+
+```
+tree -a -I runs
+```
+
+[ Expected output ]
+```
+.
+├── .claude
+│   ├── hooks
+│   │   └── kubectl-guard.sh
+│   └── settings.json
+├── .gitignore
+├── agent.kubeconfig
+├── ask.sh
+├── boundary-test.sh
+├── CLAUDE.md
+├── faults
+│   ├── bad-config.sh
+│   └── reset.sh
+├── make-kubeconfig.sh
+├── rbac.yaml
+└── README.md
+```
+
+where,
+  * `CLAUDE.md` is the prompt, `.claude/settings.json` and `.claude/hooks/kubectl-guard.sh` are the tools lock, and `agent.kubeconfig` is the identity you made in Part A.
+  * Everything else is a helper for this project: the fault scripts, the boundary test and `ask.sh`.
+
 Filename: `.claude/settings.json`
 
 ```
