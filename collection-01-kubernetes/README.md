@@ -20,6 +20,7 @@ kubectl apply -f collection-01-kubernetes/shared/apps.yaml
 | Ep | Project | Framework | Folder |
 |---|---|---|---|
 | 1 | A Kubernetes agent that can look but can't touch | Claude Code | [ep01-readonly-agent](ep01-readonly-agent) |
+| 2 | Teach your Kubernetes agent your team's runbook: Fable vs Haiku + a skill | Claude Code + Agent Skills | [ep02-troubleshooter](ep02-troubleshooter) |
 | 2 | Troubleshooter with a runbook skill | Claude Code + Skills | coming soon |
 | 3 | Observability copilot | Claude Agent SDK | coming soon |
 | 4 | Helm and Kustomize author | Goose | coming soon |
